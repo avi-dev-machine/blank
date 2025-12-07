@@ -1,3 +1,4 @@
 # Activity Log
 2025-12-06T10:03:02+05:30 | feat: implement retry logic with exponential backoff
 2025-12-07T13:39:20+05:30 | feat: implement pagination for list endpoints
+2025-12-07T15:16:11+05:30 | test: add integration tests for API routes
