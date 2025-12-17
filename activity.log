@@ -21,3 +21,4 @@
 2025-12-16T17:51:56+05:30 | docs: update setup instructions in README
 2025-12-16T22:00:46+05:30 | docs: update setup instructions in README
 2025-12-17T14:55:02+05:30 | refactor: clean up legacy configuration loader
+2025-12-17T18:40:24+05:30 | feat: support dark mode theme toggle
