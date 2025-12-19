@@ -23,3 +23,4 @@
 2025-12-17T14:55:02+05:30 | refactor: clean up legacy configuration loader
 2025-12-17T18:40:24+05:30 | feat: support dark mode theme toggle
 2025-12-17T20:35:06+05:30 | fix: handle null payload in webhook parser
+2025-12-19T14:59:22+05:30 | perf: lazy load secondary dashboard panels
