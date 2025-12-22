@@ -30,3 +30,4 @@
 2025-12-19T23:12:40+05:30 | feat: implement retry logic with exponential backoff
 2025-12-20T15:10:50+05:30 | docs: document environment variables
 2025-12-22T09:51:02+05:30 | feat: add caching layer for API responses
+2025-12-22T11:10:48+05:30 | fix: prevent memory leak on component unmount
