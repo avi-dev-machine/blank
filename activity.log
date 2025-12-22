@@ -34,3 +34,4 @@
 2025-12-22T12:44:33+05:30 | refactor: simplify query builder logic
 2025-12-22T15:13:39+05:30 | fix: handle null payload in webhook parser
 2025-12-22T15:16:35+05:30 | fix: handle edge case for empty search query
+2025-12-22T16:42:59+05:30 | fix: prevent memory leak on component unmount
