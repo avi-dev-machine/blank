@@ -36,3 +36,4 @@
 2025-12-22T15:16:35+05:30 | fix: handle edge case for empty search query
 2025-12-22T16:42:59+05:30 | fix: prevent memory leak on component unmount
 2025-12-22T19:26:09+05:30 | docs: update setup instructions in README
+2025-12-23T12:21:10+05:30 | refactor: extract shared validation helpers
