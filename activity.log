@@ -48,3 +48,4 @@
 2025-12-24T16:22:43+05:30 | fix: handle null payload in webhook parser
 2025-12-24T17:56:59+05:30 | fix: prevent memory leak on component unmount
 2025-12-24T20:27:01+05:30 | feat: implement retry logic with exponential backoff
+2025-12-24T20:40:55+05:30 | perf: reduce redundant re-renders in table view
