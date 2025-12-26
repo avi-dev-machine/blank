@@ -58,3 +58,4 @@
 2025-12-26T10:33:06+05:30 | feat: add export to CSV functionality
 2025-12-26T11:49:37+05:30 | feat: implement retry logic with exponential backoff
 2025-12-26T12:21:56+05:30 | perf: reduce redundant re-renders in table view
+2025-12-26T16:44:48+05:30 | feat: add export to CSV functionality
