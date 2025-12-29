@@ -61,3 +61,4 @@
 2025-12-26T16:44:48+05:30 | feat: add export to CSV functionality
 2025-12-26T17:20:52+05:30 | refactor: extract shared validation helpers
 2025-12-26T20:22:19+05:30 | refactor: clean up legacy configuration loader
+2025-12-29T16:37:14+05:30 | fix: handle null payload in webhook parser
