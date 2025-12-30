@@ -68,3 +68,4 @@
 2025-12-30T13:13:26+05:30 | fix: patch token refresh loop on 401 response
 2025-12-30T20:31:39+05:30 | feat: implement retry logic with exponential backoff
 2025-12-30T21:33:48+05:30 | test: add integration tests for API routes
+2025-12-30T23:41:26+05:30 | refactor: simplify query builder logic
