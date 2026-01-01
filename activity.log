@@ -74,3 +74,4 @@
 2025-12-31T18:36:55+05:30 | fix: patch token refresh loop on 401 response
 2025-12-31T20:53:20+05:30 | refactor: clean up legacy configuration loader
 2025-12-31T23:45:39+05:30 | test: add integration tests for API routes
+2026-01-01T10:43:36+05:30 | feat: add caching layer for API responses
