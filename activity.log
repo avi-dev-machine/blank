@@ -82,3 +82,4 @@
 2026-01-01T18:48:21+05:30 | feat: add request validation middleware
 2026-01-02T12:13:20+05:30 | feat: implement retry logic with exponential backoff
 2026-01-02T16:24:53+05:30 | fix: resolve race condition in async state update
+2026-01-02T20:35:18+05:30 | fix: patch token refresh loop on 401 response
