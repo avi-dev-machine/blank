@@ -84,3 +84,4 @@
 2026-01-02T16:24:53+05:30 | fix: resolve race condition in async state update
 2026-01-02T20:35:18+05:30 | fix: patch token refresh loop on 401 response
 2026-01-02T22:20:39+05:30 | test: add unit tests for auth utilities
+2026-01-05T12:21:12+05:30 | refactor: reorganize module exports
