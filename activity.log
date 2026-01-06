@@ -87,3 +87,4 @@
 2026-01-05T12:21:12+05:30 | refactor: reorganize module exports
 2026-01-05T15:19:38+05:30 | chore: clean up unused imports
 2026-01-05T20:48:02+05:30 | docs: document environment variables
+2026-01-06T19:35:20+05:30 | feat: add caching layer for API responses
