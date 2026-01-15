@@ -95,3 +95,4 @@
 2026-01-15T13:07:33+05:30 | perf: optimize database index lookup
 2026-01-15T16:39:04+05:30 | refactor: extract shared validation helpers
 2026-01-15T17:02:25+05:30 | feat: support dark mode theme toggle
+2026-01-15T19:26:30+05:30 | fix: handle null payload in webhook parser
