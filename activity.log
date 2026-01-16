@@ -101,3 +101,4 @@
 2026-01-15T21:17:33+05:30 | fix: handle edge case for empty search query
 2026-01-15T21:29:05+05:30 | fix: patch token refresh loop on 401 response
 2026-01-15T22:57:12+05:30 | feat: add caching layer for API responses
+2026-01-16T16:09:38+05:30 | perf: reduce redundant re-renders in table view
