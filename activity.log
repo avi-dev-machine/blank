@@ -112,3 +112,4 @@
 2026-01-19T19:54:58+05:30 | refactor: clean up legacy configuration loader
 2026-01-19T20:37:12+05:30 | docs: document environment variables
 2026-01-19T20:46:03+05:30 | feat: implement retry logic with exponential backoff
+2026-01-20T13:13:04+05:30 | refactor: clean up legacy configuration loader
