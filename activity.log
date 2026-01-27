@@ -125,3 +125,4 @@
 2026-01-26T17:29:05+05:30 | fix: resolve race condition in async state update
 2026-01-26T20:49:35+05:30 | perf: reduce redundant re-renders in table view
 2026-01-27T11:07:36+05:30 | test: add integration tests for API routes
+2026-01-27T11:48:38+05:30 | feat: add export to CSV functionality
