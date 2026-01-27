@@ -129,3 +129,4 @@
 2026-01-27T12:11:41+05:30 | refactor: clean up legacy configuration loader
 2026-01-27T12:35:02+05:30 | fix: handle null payload in webhook parser
 2026-01-27T17:00:59+05:30 | fix: correct timezone offset in date formatter
+2026-01-27T17:17:28+05:30 | perf: lazy load secondary dashboard panels
