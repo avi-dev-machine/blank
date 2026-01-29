@@ -135,3 +135,4 @@
 2026-01-28T16:19:24+05:30 | feat: add caching layer for API responses
 2026-01-28T20:54:56+05:30 | fix: patch token refresh loop on 401 response
 2026-01-28T21:02:37+05:30 | feat: implement retry logic with exponential backoff
+2026-01-29T13:42:43+05:30 | feat: implement pagination for list endpoints
