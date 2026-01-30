@@ -140,3 +140,4 @@
 2026-01-29T19:23:17+05:30 | fix: correct timezone offset in date formatter
 2026-01-29T21:02:56+05:30 | feat: implement pagination for list endpoints
 2026-01-30T12:20:12+05:30 | feat: add request validation middleware
+2026-01-30T14:07:13+05:30 | docs: document environment variables
