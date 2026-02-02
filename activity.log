@@ -144,3 +144,4 @@
 2026-01-31T17:52:27+05:30 | feat: implement pagination for list endpoints
 2026-02-01T18:50:24+05:30 | fix: handle null payload in webhook parser
 2026-02-02T10:11:43+05:30 | feat: add request validation middleware
+2026-02-02T14:43:21+05:30 | feat: implement retry logic with exponential backoff
