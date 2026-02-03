@@ -155,3 +155,4 @@
 2026-02-03T12:51:34+05:30 | chore: update linter rules and formatting
 2026-02-03T13:37:40+05:30 | perf: lazy load secondary dashboard panels
 2026-02-03T18:40:27+05:30 | refactor: simplify query builder logic
+2026-02-03T20:21:23+05:30 | fix: handle null payload in webhook parser
