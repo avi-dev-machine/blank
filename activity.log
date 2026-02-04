@@ -162,3 +162,4 @@
 2026-02-03T21:41:05+05:30 | feat: add request validation middleware
 2026-02-03T23:56:50+05:30 | style: align spacing and typography tokens
 2026-02-04T11:51:45+05:30 | refactor: clean up legacy configuration loader
+2026-02-04T13:04:07+05:30 | docs: update setup instructions in README
