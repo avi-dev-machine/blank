@@ -172,3 +172,4 @@
 2026-02-05T20:45:35+05:30 | fix: correct timezone offset in date formatter
 2026-02-05T20:48:43+05:30 | test: cover edge cases in parser module
 2026-02-06T10:11:02+05:30 | fix: correct timezone offset in date formatter
+2026-02-06T13:28:50+05:30 | chore: update linter rules and formatting
