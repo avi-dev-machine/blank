@@ -176,3 +176,4 @@
 2026-02-06T14:13:33+05:30 | feat: add export to CSV functionality
 2026-02-06T22:48:00+05:30 | docs: document environment variables
 2026-02-06T23:35:49+05:30 | feat: support dark mode theme toggle
+2026-02-10T16:16:00+05:30 | feat: implement retry logic with exponential backoff
