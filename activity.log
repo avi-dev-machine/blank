@@ -221,3 +221,4 @@
 2026-02-27T13:25:05+05:30 | refactor: clean up legacy configuration loader
 2026-02-27T21:01:42+05:30 | fix: handle null payload in webhook parser
 2026-02-27T22:59:18+05:30 | fix: correct timezone offset in date formatter
+2026-02-27T23:40:03+05:30 | chore: update linter rules and formatting
