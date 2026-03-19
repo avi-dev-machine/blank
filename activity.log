@@ -243,3 +243,4 @@
 2026-03-13T23:36:27+05:30 | feat: add keyboard shortcuts for navigation
 2026-03-15T09:18:44+05:30 | perf: reduce redundant re-renders in table view
 2026-03-18T22:57:28+05:30 | feat: implement pagination for list endpoints
+2026-03-19T20:34:01+05:30 | refactor: simplify query builder logic
