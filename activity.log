@@ -256,3 +256,4 @@
 2026-03-29T20:00:20+05:30 | docs: update setup instructions in README
 2026-03-29T20:32:45+05:30 | refactor: clean up legacy configuration loader
 2026-03-29T21:24:47+05:30 | feat: implement pagination for list endpoints
+2026-04-01T20:18:07+05:30 | fix: resolve race condition in async state update
