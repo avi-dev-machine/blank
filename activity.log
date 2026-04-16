@@ -289,3 +289,4 @@
 2026-04-16T16:08:09+05:30 | refactor: extract shared validation helpers
 2026-04-16T16:30:11+05:30 | refactor: extract shared validation helpers
 2026-04-16T22:44:52+05:30 | feat: add export to CSV functionality
+2026-04-16T23:21:46+05:30 | perf: lazy load secondary dashboard panels
