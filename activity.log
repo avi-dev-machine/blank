@@ -297,3 +297,4 @@
 2026-04-17T17:07:22+05:30 | feat: add request validation middleware
 2026-04-17T17:13:15+05:30 | style: align spacing and typography tokens
 2026-04-17T19:27:07+05:30 | style: align spacing and typography tokens
+2026-04-17T20:09:01+05:30 | fix: correct timezone offset in date formatter
