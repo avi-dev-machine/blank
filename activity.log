@@ -298,3 +298,4 @@
 2026-04-17T17:13:15+05:30 | style: align spacing and typography tokens
 2026-04-17T19:27:07+05:30 | style: align spacing and typography tokens
 2026-04-17T20:09:01+05:30 | fix: correct timezone offset in date formatter
+2026-04-19T09:46:58+05:30 | test: cover edge cases in parser module
