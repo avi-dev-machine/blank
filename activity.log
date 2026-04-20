@@ -306,3 +306,4 @@
 2026-04-20T17:31:46+05:30 | docs: update setup instructions in README
 2026-04-20T19:06:13+05:30 | fix: resolve race condition in async state update
 2026-04-20T20:48:47+05:30 | docs: update setup instructions in README
+2026-04-20T22:00:41+05:30 | perf: lazy load secondary dashboard panels
