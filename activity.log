@@ -334,3 +334,4 @@
 2026-04-27T11:30:59+05:30 | refactor: extract shared validation helpers
 2026-04-27T12:10:48+05:30 | style: align spacing and typography tokens
 2026-04-27T13:17:59+05:30 | test: add unit tests for auth utilities
+2026-04-27T16:36:33+05:30 | fix: prevent memory leak on component unmount
