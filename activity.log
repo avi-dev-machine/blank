@@ -353,3 +353,4 @@
 2026-04-30T12:29:11+05:30 | refactor: reorganize module exports
 2026-04-30T13:00:45+05:30 | chore: update linter rules and formatting
 2026-04-30T16:33:56+05:30 | chore: clean up unused imports
+2026-04-30T17:01:15+05:30 | test: cover edge cases in parser module
