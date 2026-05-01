@@ -356,3 +356,4 @@
 2026-04-30T17:01:15+05:30 | test: cover edge cases in parser module
 2026-04-30T20:57:57+05:30 | refactor: extract shared validation helpers
 2026-04-30T22:52:52+05:30 | perf: optimize database index lookup
+2026-05-01T14:05:43+05:30 | feat: add request validation middleware
