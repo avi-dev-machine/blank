@@ -362,3 +362,4 @@
 2026-05-01T21:06:22+05:30 | fix: handle edge case for empty search query
 2026-05-01T22:59:41+05:30 | fix: handle edge case for empty search query
 2026-05-04T10:42:35+05:30 | refactor: extract shared validation helpers
+2026-05-04T18:09:13+05:30 | refactor: extract shared validation helpers
