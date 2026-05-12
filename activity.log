@@ -368,3 +368,4 @@
 2026-05-08T22:13:44+05:30 | refactor: reorganize module exports
 2026-05-11T11:09:25+05:30 | feat: add keyboard shortcuts for navigation
 2026-05-11T19:07:23+05:30 | fix: handle edge case for empty search query
+2026-05-12T16:03:17+05:30 | perf: lazy load secondary dashboard panels
