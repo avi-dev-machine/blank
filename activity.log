@@ -389,3 +389,4 @@
 2026-05-19T10:53:48+05:30 | docs: update setup instructions in README
 2026-05-19T16:18:14+05:30 | feat: add keyboard shortcuts for navigation
 2026-05-20T12:47:27+05:30 | feat: support dark mode theme toggle
+2026-05-20T19:01:46+05:30 | feat: add caching layer for API responses
