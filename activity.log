@@ -390,3 +390,4 @@
 2026-05-19T16:18:14+05:30 | feat: add keyboard shortcuts for navigation
 2026-05-20T12:47:27+05:30 | feat: support dark mode theme toggle
 2026-05-20T19:01:46+05:30 | feat: add caching layer for API responses
+2026-05-20T20:09:06+05:30 | refactor: extract shared validation helpers
