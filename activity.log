@@ -395,3 +395,4 @@
 2026-05-21T13:13:30+05:30 | docs: update setup instructions in README
 2026-05-21T14:28:01+05:30 | feat: add keyboard shortcuts for navigation
 2026-05-21T17:44:25+05:30 | test: cover edge cases in parser module
+2026-05-21T18:20:04+05:30 | fix: resolve race condition in async state update
