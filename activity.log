@@ -402,3 +402,4 @@
 2026-05-22T13:51:58+05:30 | refactor: simplify query builder logic
 2026-05-22T20:09:28+05:30 | refactor: extract shared validation helpers
 2026-05-22T22:13:03+05:30 | refactor: reorganize module exports
+2026-05-22T23:30:15+05:30 | test: cover edge cases in parser module
