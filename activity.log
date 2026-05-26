@@ -405,3 +405,4 @@
 2026-05-22T23:30:15+05:30 | test: cover edge cases in parser module
 2026-05-24T19:20:19+05:30 | refactor: extract shared validation helpers
 2026-05-25T20:45:27+05:30 | feat: support dark mode theme toggle
+2026-05-26T13:28:22+05:30 | chore: update linter rules and formatting
