@@ -409,3 +409,4 @@
 2026-05-26T21:37:15+05:30 | feat: add keyboard shortcuts for navigation
 2026-05-28T13:04:40+05:30 | feat: add caching layer for API responses
 2026-05-28T17:15:17+05:30 | docs: update setup instructions in README
+2026-05-28T18:36:14+05:30 | fix: correct timezone offset in date formatter
