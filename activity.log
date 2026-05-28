@@ -408,3 +408,4 @@
 2026-05-26T13:28:22+05:30 | chore: update linter rules and formatting
 2026-05-26T21:37:15+05:30 | feat: add keyboard shortcuts for navigation
 2026-05-28T13:04:40+05:30 | feat: add caching layer for API responses
+2026-05-28T17:15:17+05:30 | docs: update setup instructions in README
