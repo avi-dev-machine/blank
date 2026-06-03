@@ -412,3 +412,4 @@
 2026-05-28T18:36:14+05:30 | fix: correct timezone offset in date formatter
 2026-06-02T11:43:49+05:30 | feat: add keyboard shortcuts for navigation
 2026-06-02T18:25:09+05:30 | fix: patch token refresh loop on 401 response
+2026-06-03T09:19:14+05:30 | fix: handle null payload in webhook parser
