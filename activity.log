@@ -427,3 +427,4 @@
 2026-06-05T10:15:28+05:30 | style: align spacing and typography tokens
 2026-06-05T10:23:40+05:30 | fix: correct timezone offset in date formatter
 2026-06-05T11:36:16+05:30 | test: add unit tests for auth utilities
+2026-06-05T12:35:39+05:30 | test: add integration tests for API routes
