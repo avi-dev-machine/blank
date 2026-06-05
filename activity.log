@@ -424,3 +424,4 @@
 2026-06-04T20:45:06+05:30 | chore: bump dependencies and lockfile
 2026-06-04T21:51:51+05:30 | feat: add export to CSV functionality
 2026-06-05T10:13:33+05:30 | test: cover edge cases in parser module
+2026-06-05T10:15:28+05:30 | style: align spacing and typography tokens
