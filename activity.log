@@ -430,3 +430,4 @@
 2026-06-05T12:35:39+05:30 | test: add integration tests for API routes
 2026-06-05T17:42:27+05:30 | feat: support dark mode theme toggle
 2026-06-05T18:47:56+05:30 | style: align spacing and typography tokens
+2026-06-07T14:33:29+05:30 | perf: reduce redundant re-renders in table view
