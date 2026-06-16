@@ -459,3 +459,4 @@
 2026-06-15T19:38:41+05:30 | fix: prevent memory leak on component unmount
 2026-06-16T11:44:20+05:30 | fix: prevent memory leak on component unmount
 2026-06-16T14:08:46+05:30 | perf: optimize database index lookup
+2026-06-16T15:58:20+05:30 | fix: correct timezone offset in date formatter
