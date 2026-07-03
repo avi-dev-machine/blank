@@ -489,3 +489,4 @@
 2026-06-29T14:54:22+05:30 | refactor: simplify query builder logic
 2026-07-02T17:43:51+05:30 | feat: support dark mode theme toggle
 2026-07-02T19:02:32+05:30 | docs: update setup instructions in README
+2026-07-03T16:01:42+05:30 | perf: lazy load secondary dashboard panels
