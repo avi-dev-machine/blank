@@ -497,3 +497,4 @@
 2026-07-06T19:44:20+05:30 | feat: add keyboard shortcuts for navigation
 2026-07-07T12:05:49+05:30 | fix: prevent memory leak on component unmount
 2026-07-07T15:11:37+05:30 | style: align spacing and typography tokens
+2026-07-07T18:24:32+05:30 | feat: add export to CSV functionality
