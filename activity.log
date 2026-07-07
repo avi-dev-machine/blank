@@ -498,3 +498,4 @@
 2026-07-07T12:05:49+05:30 | fix: prevent memory leak on component unmount
 2026-07-07T15:11:37+05:30 | style: align spacing and typography tokens
 2026-07-07T18:24:32+05:30 | feat: add export to CSV functionality
+2026-07-07T21:12:52+05:30 | feat: implement retry logic with exponential backoff
