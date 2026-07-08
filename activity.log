@@ -500,3 +500,4 @@
 2026-07-07T18:24:32+05:30 | feat: add export to CSV functionality
 2026-07-07T21:12:52+05:30 | feat: implement retry logic with exponential backoff
 2026-07-08T09:00:05+05:30 | docs: update setup instructions in README
+2026-07-08T13:50:50+05:30 | refactor: extract shared validation helpers
