@@ -513,3 +513,4 @@
 2026-07-10T11:49:24+05:30 | feat: support dark mode theme toggle
 2026-07-10T13:33:06+05:30 | fix: correct timezone offset in date formatter
 2026-07-10T15:21:37+05:30 | fix: resolve race condition in async state update
+2026-07-10T17:35:53+05:30 | fix: handle null payload in webhook parser
