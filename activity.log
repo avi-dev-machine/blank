@@ -518,3 +518,4 @@
 2026-07-10T19:17:56+05:30 | perf: lazy load secondary dashboard panels
 2026-07-14T12:27:39+05:30 | feat: support dark mode theme toggle
 2026-07-14T13:10:06+05:30 | feat: implement pagination for list endpoints
+2026-07-14T17:05:50+05:30 | refactor: reorganize module exports
