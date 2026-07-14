@@ -522,3 +522,4 @@
 2026-07-14T18:29:24+05:30 | refactor: reorganize module exports
 2026-07-14T20:28:23+05:30 | style: align spacing and typography tokens
 2026-07-14T21:47:50+05:30 | test: cover edge cases in parser module
+2026-07-14T23:57:25+05:30 | fix: handle null payload in webhook parser
