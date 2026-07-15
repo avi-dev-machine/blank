@@ -524,3 +524,4 @@
 2026-07-14T21:47:50+05:30 | test: cover edge cases in parser module
 2026-07-14T23:57:25+05:30 | fix: handle null payload in webhook parser
 2026-07-15T11:16:17+05:30 | test: cover edge cases in parser module
+2026-07-15T12:31:39+05:30 | fix: correct timezone offset in date formatter
