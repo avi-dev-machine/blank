@@ -533,3 +533,4 @@
 2026-07-15T22:24:30+05:30 | feat: add export to CSV functionality
 2026-07-15T23:09:04+05:30 | test: cover edge cases in parser module
 2026-07-16T10:22:19+05:30 | feat: add export to CSV functionality
+2026-07-16T10:37:58+05:30 | feat: add keyboard shortcuts for navigation
