@@ -544,3 +544,4 @@
 2026-07-17T14:45:23+05:30 | chore: bump dependencies and lockfile
 2026-07-17T15:27:15+05:30 | fix: prevent memory leak on component unmount
 2026-07-17T15:57:32+05:30 | feat: add export to CSV functionality
+2026-07-17T16:15:44+05:30 | fix: patch token refresh loop on 401 response
