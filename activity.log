@@ -547,3 +547,4 @@
 2026-07-17T16:15:44+05:30 | fix: patch token refresh loop on 401 response
 2026-07-17T18:45:06+05:30 | refactor: reorganize module exports
 2026-07-19T22:03:24+05:30 | feat: add keyboard shortcuts for navigation
+2026-07-20T14:09:20+05:30 | docs: document environment variables
