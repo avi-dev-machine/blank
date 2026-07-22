@@ -550,3 +550,4 @@
 2026-07-20T14:09:20+05:30 | docs: document environment variables
 2026-07-20T16:49:22+05:30 | chore: bump dependencies and lockfile
 2026-07-22T09:31:16+05:30 | test: add integration tests for API routes
+2026-07-22T11:03:25+05:30 | fix: correct timezone offset in date formatter
