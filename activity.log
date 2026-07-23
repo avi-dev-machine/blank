@@ -557,3 +557,4 @@
 2026-07-23T16:17:01+05:30 | feat: add keyboard shortcuts for navigation
 2026-07-23T19:22:40+05:30 | feat: add export to CSV functionality
 2026-07-23T22:25:22+05:30 | feat: add request validation middleware
+2026-07-23T22:29:55+05:30 | perf: reduce redundant re-renders in table view
