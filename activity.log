@@ -559,3 +559,4 @@
 2026-07-23T22:25:22+05:30 | feat: add request validation middleware
 2026-07-23T22:29:55+05:30 | perf: reduce redundant re-renders in table view
 2026-07-23T22:58:48+05:30 | docs: update setup instructions in README
+2026-07-24T13:37:02+05:30 | refactor: extract shared validation helpers
