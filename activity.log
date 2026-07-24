@@ -561,3 +561,4 @@
 2026-07-23T22:58:48+05:30 | docs: update setup instructions in README
 2026-07-24T13:37:02+05:30 | refactor: extract shared validation helpers
 2026-07-24T13:46:06+05:30 | feat: add caching layer for API responses
+2026-07-24T14:52:21+05:30 | perf: reduce redundant re-renders in table view
