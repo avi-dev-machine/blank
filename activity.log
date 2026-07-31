@@ -573,3 +573,4 @@
 2026-07-30T21:33:35+05:30 | fix: handle edge case for empty search query
 2026-07-31T10:03:48+05:30 | feat: implement pagination for list endpoints
 2026-07-31T16:54:33+05:30 | fix: handle edge case for empty search query
+2026-07-31T20:40:52+05:30 | refactor: extract shared validation helpers
