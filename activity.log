@@ -585,3 +585,4 @@
 2026-08-04T15:05:58+05:30 | fix: patch token refresh loop on 401 response
 2026-08-04T16:43:29+05:30 | fix: patch token refresh loop on 401 response
 2026-08-04T17:15:44+05:30 | fix: patch token refresh loop on 401 response
+2026-08-04T21:50:21+05:30 | fix: handle null payload in webhook parser
