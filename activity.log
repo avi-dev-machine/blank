@@ -586,3 +586,4 @@
 2026-08-04T16:43:29+05:30 | fix: patch token refresh loop on 401 response
 2026-08-04T17:15:44+05:30 | fix: patch token refresh loop on 401 response
 2026-08-04T21:50:21+05:30 | fix: handle null payload in webhook parser
+2026-08-04T22:07:00+05:30 | feat: add keyboard shortcuts for navigation
