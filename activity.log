@@ -582,3 +582,4 @@
 2026-08-02T17:07:01+05:30 | refactor: extract shared validation helpers
 2026-08-02T19:07:51+05:30 | test: cover edge cases in parser module
 2026-08-04T12:41:09+05:30 | refactor: simplify query builder logic
+2026-08-04T15:05:58+05:30 | fix: patch token refresh loop on 401 response
