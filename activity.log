@@ -581,3 +581,4 @@
 2026-08-02T13:37:40+05:30 | docs: document environment variables
 2026-08-02T17:07:01+05:30 | refactor: extract shared validation helpers
 2026-08-02T19:07:51+05:30 | test: cover edge cases in parser module
+2026-08-04T12:41:09+05:30 | refactor: simplify query builder logic
