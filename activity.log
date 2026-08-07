@@ -599,3 +599,4 @@
 2026-08-07T13:35:24+05:30 | perf: optimize database index lookup
 2026-08-07T14:46:08+05:30 | fix: patch token refresh loop on 401 response
 2026-08-07T17:15:52+05:30 | fix: prevent memory leak on component unmount
+2026-08-07T20:27:24+05:30 | feat: add request validation middleware
