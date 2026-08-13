@@ -607,3 +607,4 @@
 2026-08-10T17:33:23+05:30 | feat: add caching layer for API responses
 2026-08-10T21:21:33+05:30 | feat: add keyboard shortcuts for navigation
 2026-08-12T18:19:36+05:30 | fix: handle edge case for empty search query
+2026-08-13T12:40:29+05:30 | refactor: extract shared validation helpers
