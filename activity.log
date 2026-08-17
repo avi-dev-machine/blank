@@ -610,3 +610,4 @@
 2026-08-13T12:40:29+05:30 | refactor: extract shared validation helpers
 2026-08-14T11:58:18+05:30 | feat: add keyboard shortcuts for navigation
 2026-08-14T12:41:50+05:30 | perf: reduce redundant re-renders in table view
+2026-08-17T09:27:07+05:30 | test: cover edge cases in parser module
