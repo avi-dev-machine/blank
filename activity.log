@@ -613,3 +613,4 @@
 2026-08-17T09:27:07+05:30 | test: cover edge cases in parser module
 2026-08-17T23:11:05+05:30 | perf: optimize database index lookup
 2026-08-18T11:48:04+05:30 | fix: handle edge case for empty search query
+2026-08-18T14:40:59+05:30 | refactor: simplify query builder logic
