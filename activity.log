@@ -614,3 +614,4 @@
 2026-08-17T23:11:05+05:30 | perf: optimize database index lookup
 2026-08-18T11:48:04+05:30 | fix: handle edge case for empty search query
 2026-08-18T14:40:59+05:30 | refactor: simplify query builder logic
+2026-08-19T12:27:13+05:30 | fix: correct timezone offset in date formatter
