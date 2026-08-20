@@ -621,3 +621,4 @@
 2026-08-19T18:59:01+05:30 | test: cover edge cases in parser module
 2026-08-19T21:22:33+05:30 | feat: add export to CSV functionality
 2026-08-20T10:15:52+05:30 | refactor: extract shared validation helpers
+2026-08-20T17:25:18+05:30 | fix: patch token refresh loop on 401 response
