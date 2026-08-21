@@ -624,3 +624,4 @@
 2026-08-20T17:25:18+05:30 | fix: patch token refresh loop on 401 response
 2026-08-20T22:51:13+05:30 | test: cover edge cases in parser module
 2026-08-20T23:53:21+05:30 | perf: lazy load secondary dashboard panels
+2026-08-21T14:41:01+05:30 | feat: implement retry logic with exponential backoff
