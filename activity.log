@@ -637,3 +637,4 @@
 2026-08-26T19:39:30+05:30 | style: align spacing and typography tokens
 2026-08-26T21:32:41+05:30 | chore: clean up unused imports
 2026-08-27T13:54:15+05:30 | feat: implement retry logic with exponential backoff
+2026-08-28T13:29:13+05:30 | refactor: clean up legacy configuration loader
