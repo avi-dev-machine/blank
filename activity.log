@@ -646,3 +646,4 @@
 2026-09-04T16:04:17+05:30 | style: align spacing and typography tokens
 2026-09-04T17:03:51+05:30 | feat: support dark mode theme toggle
 2026-09-04T19:12:33+05:30 | chore: update linter rules and formatting
+2026-09-05T15:39:48+05:30 | refactor: clean up legacy configuration loader
