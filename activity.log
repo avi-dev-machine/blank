@@ -648,3 +648,4 @@
 2026-09-04T19:12:33+05:30 | chore: update linter rules and formatting
 2026-09-05T15:39:48+05:30 | refactor: clean up legacy configuration loader
 2026-09-07T13:15:01+05:30 | feat: support dark mode theme toggle
+2026-09-07T15:30:32+05:30 | refactor: reorganize module exports
