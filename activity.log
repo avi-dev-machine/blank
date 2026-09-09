@@ -654,3 +654,4 @@
 2026-09-08T21:37:09+05:30 | feat: add export to CSV functionality
 2026-09-08T22:13:25+05:30 | fix: handle null payload in webhook parser
 2026-09-09T14:38:29+05:30 | perf: optimize database index lookup
+2026-09-09T16:36:32+05:30 | docs: update setup instructions in README
