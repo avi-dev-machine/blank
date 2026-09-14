@@ -669,3 +669,4 @@
 2026-09-12T20:29:13+05:30 | feat: add export to CSV functionality
 2026-09-14T12:26:39+05:30 | feat: support dark mode theme toggle
 2026-09-14T14:03:30+05:30 | refactor: simplify query builder logic
+2026-09-14T19:01:50+05:30 | perf: reduce redundant re-renders in table view
