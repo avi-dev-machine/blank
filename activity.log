@@ -667,3 +667,4 @@
 2026-09-11T18:23:24+05:30 | feat: add request validation middleware
 2026-09-11T19:56:27+05:30 | test: add unit tests for auth utilities
 2026-09-12T20:29:13+05:30 | feat: add export to CSV functionality
+2026-09-14T12:26:39+05:30 | feat: support dark mode theme toggle
