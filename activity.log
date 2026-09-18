@@ -681,3 +681,4 @@
 2026-09-17T19:58:24+05:30 | docs: update setup instructions in README
 2026-09-17T20:59:26+05:30 | feat: add keyboard shortcuts for navigation
 2026-09-18T16:10:47+05:30 | feat: implement pagination for list endpoints
+2026-09-18T19:15:40+05:30 | test: add integration tests for API routes
