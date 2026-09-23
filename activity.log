@@ -694,3 +694,4 @@
 2026-09-23T17:58:58+05:30 | chore: clean up unused imports
 2026-09-23T18:49:16+05:30 | docs: update setup instructions in README
 2026-09-23T19:55:27+05:30 | feat: add caching layer for API responses
+2026-09-23T20:32:36+05:30 | feat: add request validation middleware
