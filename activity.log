@@ -700,3 +700,4 @@
 2026-09-24T20:59:43+05:30 | fix: patch token refresh loop on 401 response
 2026-09-25T11:49:59+05:30 | fix: resolve race condition in async state update
 2026-09-25T12:11:01+05:30 | fix: handle null payload in webhook parser
+2026-09-25T14:23:16+05:30 | chore: bump dependencies and lockfile
