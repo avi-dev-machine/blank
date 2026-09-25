@@ -702,3 +702,4 @@
 2026-09-25T12:11:01+05:30 | fix: handle null payload in webhook parser
 2026-09-25T14:23:16+05:30 | chore: bump dependencies and lockfile
 2026-09-25T15:57:36+05:30 | fix: handle edge case for empty search query
+2026-09-25T17:49:21+05:30 | feat: implement pagination for list endpoints
