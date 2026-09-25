@@ -699,3 +699,4 @@
 2026-09-24T20:31:19+05:30 | refactor: clean up legacy configuration loader
 2026-09-24T20:59:43+05:30 | fix: patch token refresh loop on 401 response
 2026-09-25T11:49:59+05:30 | fix: resolve race condition in async state update
+2026-09-25T12:11:01+05:30 | fix: handle null payload in webhook parser
