@@ -708,3 +708,4 @@
 2026-09-25T21:48:45+05:30 | refactor: extract shared validation helpers
 2026-09-25T22:04:19+05:30 | refactor: simplify query builder logic
 2026-09-25T22:11:21+05:30 | refactor: extract shared validation helpers
+2026-09-26T12:10:36+05:30 | fix: prevent memory leak on component unmount
