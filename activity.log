@@ -725,3 +725,4 @@
 2026-09-29T17:54:26+05:30 | test: add unit tests for auth utilities
 2026-09-29T20:58:54+05:30 | feat: add caching layer for API responses
 2026-09-29T22:54:34+05:30 | chore: bump dependencies and lockfile
+2026-09-29T23:24:23+05:30 | docs: update setup instructions in README
