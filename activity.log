@@ -729,3 +729,4 @@
 2026-09-30T10:22:01+05:30 | chore: clean up unused imports
 2026-09-30T19:46:23+05:30 | perf: lazy load secondary dashboard panels
 2026-09-30T20:13:59+05:30 | fix: handle null payload in webhook parser
+2026-09-30T20:53:12+05:30 | feat: add caching layer for API responses
