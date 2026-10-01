@@ -736,3 +736,4 @@
 2026-09-30T23:19:43+05:30 | test: add unit tests for auth utilities
 2026-10-01T14:13:19+05:30 | chore: clean up unused imports
 2026-10-01T20:10:19+05:30 | feat: add request validation middleware
+2026-10-01T21:15:10+05:30 | refactor: extract shared validation helpers
