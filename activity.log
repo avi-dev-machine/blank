@@ -746,3 +746,4 @@
 2026-10-06T13:10:32+05:30 | fix: handle edge case for empty search query
 2026-10-06T16:20:03+05:30 | test: cover edge cases in parser module
 2026-10-06T20:52:59+05:30 | style: align spacing and typography tokens
+2026-10-06T21:44:22+05:30 | fix: handle null payload in webhook parser
