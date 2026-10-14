@@ -759,3 +759,4 @@
 2026-10-13T16:51:22+05:30 | feat: support dark mode theme toggle
 2026-10-13T23:37:34+05:30 | refactor: reorganize module exports
 2026-10-14T15:05:59+05:30 | chore: update linter rules and formatting
+2026-10-14T17:06:46+05:30 | refactor: clean up legacy configuration loader
