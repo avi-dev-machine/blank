@@ -761,3 +761,4 @@
 2026-10-14T15:05:59+05:30 | chore: update linter rules and formatting
 2026-10-14T17:06:46+05:30 | refactor: clean up legacy configuration loader
 2026-10-14T22:47:12+05:30 | chore: bump dependencies and lockfile
+2026-10-15T09:23:53+05:30 | docs: update setup instructions in README
