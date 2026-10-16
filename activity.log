@@ -775,3 +775,4 @@
 2026-10-16T17:47:50+05:30 | fix: patch token refresh loop on 401 response
 2026-10-16T18:10:29+05:30 | feat: add keyboard shortcuts for navigation
 2026-10-16T18:15:57+05:30 | feat: add export to CSV functionality
+2026-10-16T20:29:53+05:30 | feat: add keyboard shortcuts for navigation
