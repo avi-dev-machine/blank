@@ -780,3 +780,4 @@
 2026-10-17T12:34:40+05:30 | docs: document environment variables
 2026-10-17T19:26:25+05:30 | fix: handle edge case for empty search query
 2026-10-19T12:20:06+05:30 | fix: handle edge case for empty search query
+2026-10-19T13:07:06+05:30 | docs: update setup instructions in README
