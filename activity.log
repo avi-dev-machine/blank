@@ -788,3 +788,4 @@
 2026-10-21T15:09:39+05:30 | chore: bump dependencies and lockfile
 2026-10-21T19:29:26+05:30 | chore: bump dependencies and lockfile
 2026-10-21T20:29:17+05:30 | test: add unit tests for auth utilities
+2026-10-21T22:43:03+05:30 | feat: add keyboard shortcuts for navigation
