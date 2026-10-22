@@ -793,3 +793,4 @@
 2026-10-22T15:25:29+05:30 | test: add unit tests for auth utilities
 2026-10-22T16:43:42+05:30 | refactor: reorganize module exports
 2026-10-22T16:58:57+05:30 | chore: bump dependencies and lockfile
+2026-10-22T18:56:19+05:30 | feat: add export to CSV functionality
