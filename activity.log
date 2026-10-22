@@ -796,3 +796,4 @@
 2026-10-22T18:56:19+05:30 | feat: add export to CSV functionality
 2026-10-22T22:11:15+05:30 | fix: handle edge case for empty search query
 2026-10-22T22:29:41+05:30 | test: add unit tests for auth utilities
+2026-10-22T22:48:22+05:30 | feat: add request validation middleware
