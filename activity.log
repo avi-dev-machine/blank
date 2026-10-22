@@ -795,3 +795,4 @@
 2026-10-22T16:58:57+05:30 | chore: bump dependencies and lockfile
 2026-10-22T18:56:19+05:30 | feat: add export to CSV functionality
 2026-10-22T22:11:15+05:30 | fix: handle edge case for empty search query
+2026-10-22T22:29:41+05:30 | test: add unit tests for auth utilities
