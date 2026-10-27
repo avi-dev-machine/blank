@@ -800,3 +800,4 @@
 2026-10-24T15:14:28+05:30 | fix: correct timezone offset in date formatter
 2026-10-24T18:35:18+05:30 | test: add unit tests for auth utilities
 2026-10-24T23:41:28+05:30 | docs: update setup instructions in README
+2026-10-27T10:18:01+05:30 | feat: add caching layer for API responses
