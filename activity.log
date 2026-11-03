@@ -833,3 +833,4 @@
 2026-11-02T18:28:07+05:30 | docs: update setup instructions in README
 2026-11-03T19:04:38+05:30 | style: align spacing and typography tokens
 2026-11-03T22:20:54+05:30 | chore: update linter rules and formatting
+2026-11-03T23:51:43+05:30 | feat: add caching layer for API responses
