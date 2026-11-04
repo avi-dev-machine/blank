@@ -835,3 +835,4 @@
 2026-11-03T22:20:54+05:30 | chore: update linter rules and formatting
 2026-11-03T23:51:43+05:30 | feat: add caching layer for API responses
 2026-11-04T10:54:45+05:30 | feat: support dark mode theme toggle
+2026-11-04T13:14:09+05:30 | feat: add export to CSV functionality
