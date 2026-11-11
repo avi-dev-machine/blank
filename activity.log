@@ -857,3 +857,4 @@
 2026-11-10T16:45:48+05:30 | fix: patch token refresh loop on 401 response
 2026-11-11T13:01:17+05:30 | chore: update linter rules and formatting
 2026-11-11T13:17:30+05:30 | feat: add caching layer for API responses
+2026-11-11T14:21:06+05:30 | docs: document environment variables
