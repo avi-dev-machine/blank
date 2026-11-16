@@ -867,3 +867,4 @@
 2026-11-15T21:00:17+05:30 | style: align spacing and typography tokens
 2026-11-15T21:59:42+05:30 | test: add integration tests for API routes
 2026-11-16T10:10:21+05:30 | perf: lazy load secondary dashboard panels
+2026-11-16T10:14:10+05:30 | feat: support dark mode theme toggle
