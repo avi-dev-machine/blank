@@ -890,3 +890,4 @@
 2026-11-19T18:07:11+05:30 | feat: support dark mode theme toggle
 2026-11-19T22:17:39+05:30 | feat: add keyboard shortcuts for navigation
 2026-11-19T22:22:48+05:30 | feat: implement pagination for list endpoints
+2026-11-20T17:07:26+05:30 | perf: reduce redundant re-renders in table view
