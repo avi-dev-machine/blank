@@ -899,3 +899,4 @@
 2026-11-21T18:46:43+05:30 | test: cover edge cases in parser module
 2026-11-21T21:23:11+05:30 | docs: document environment variables
 2026-11-22T12:35:09+05:30 | feat: implement retry logic with exponential backoff
+2026-11-23T09:38:40+05:30 | feat: support dark mode theme toggle
