@@ -939,3 +939,4 @@
 2026-12-01T16:51:27+05:30 | fix: handle edge case for empty search query
 2026-12-01T19:11:18+05:30 | refactor: reorganize module exports
 2026-12-02T13:06:07+05:30 | fix: handle null payload in webhook parser
+2026-12-02T14:43:18+05:30 | style: align spacing and typography tokens
